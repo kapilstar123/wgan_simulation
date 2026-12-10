@@ -7,7 +7,7 @@ Comparative analysis of GANs and Wasserstein GANs on synthetic multimodal distri
 A comparative simulation of standard GAN and WGAN was conducted using a synthetic eight-component Gaussian mixture distribution. Model performance was evaluated using mode coverage, near-mode sample concentration, and visual comparisons of generated and target distributions.
 
 **Contents**
-WGAN_Simulation.ipynd - Simulation Methodology, Implementation, and Results
+WGAN_Simulation.ipynb - Simulation Methodology, Implementation, and Results
 wgan_simulation_metrics.csv - Performance Metrics
 wgan_simulation_poster.png
 
